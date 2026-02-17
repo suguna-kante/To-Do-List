@@ -1,0 +1,86 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: #eb9c64e2;
+}
+
+.todo-container {
+  width: 400px;
+  margin: 100px auto;
+  background: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgb(128, 128, 128);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: green;
+}
+
+/* Task List */
+
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete-btn {
+  background: red;
+  border: none;
+  padding: 6px 10px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+#taskList {
+  margin-top: 20px;
+  padding: 0;
+}
+
+#taskList li {
+  list-style: none;
+  background: #f0f0f0;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#taskList li span {
+  font-size: 18px;
+  color: black;
+}
+
